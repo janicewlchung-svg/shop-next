@@ -21,6 +21,15 @@ export async function generateMetadata({
     return { title: SITE_NAME };
   }
 
+  const shareImage = product.image
+    ? {
+        url: product.image,
+        width: 800,
+        height: 800,
+        alt: product.imageAlt ?? product.name,
+      }
+    : undefined;
+
   return {
     title: product.name,
     description: product.introduction,
@@ -28,20 +37,13 @@ export async function generateMetadata({
       title: `${product.name} | ${SITE_NAME}`,
       description: product.introduction,
       siteName: SITE_NAME,
-      images: [
-        {
-          url: product.image,
-          width: 800,
-          height: 800,
-          alt: product.imageAlt,
-        },
-      ],
+      images: shareImage ? [shareImage] : undefined,
     },
     twitter: {
       card: "summary_large_image",
       title: `${product.name} | ${SITE_NAME}`,
       description: product.introduction,
-      images: [product.image],
+      images: product.image ? [product.image] : undefined,
     },
   };
 }
