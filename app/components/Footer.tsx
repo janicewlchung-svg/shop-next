@@ -5,7 +5,7 @@ import { navLinks } from "./nav-links";
 export default function Footer() {
   return (
     <footer className="night-sky mt-auto border-t-[3px] border-[#f6d36a]">
-      <div className="mx-auto flex w-full max-w-4xl flex-col items-center gap-4 px-6 py-8 sm:px-10">
+      <div className="mx-auto flex w-full max-w-4xl flex-col items-center gap-4 px-4 py-8 sm:px-10">
         <BrandMark href="/" />
         <nav
           aria-label="Footer"

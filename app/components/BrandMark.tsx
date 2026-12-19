@@ -5,9 +5,11 @@ import MoonIcon from "./MoonIcon";
 export default function BrandMark({
   href = "/",
   size = "md",
+  compact = false,
 }: {
   href?: string;
   size?: "md" | "lg";
+  compact?: boolean;
 }) {
   const isLarge = size === "lg";
   const content = (
@@ -20,8 +22,12 @@ export default function BrandMark({
         <MoonIcon className={isLarge ? "h-9 w-9" : "h-6 w-6"} />
       </span>
       <span
-        className={`font-heading whitespace-nowrap tracking-wide ${
-          isLarge ? "text-4xl sm:text-6xl" : "text-base sm:text-lg"
+        className={`font-heading tracking-wide ${
+          isLarge
+            ? "text-3xl sm:text-6xl"
+            : compact
+              ? "hidden text-base min-[420px]:inline sm:text-lg"
+              : "text-base sm:text-lg"
         }`}
       >
         {SITE_NAME}
@@ -33,6 +39,7 @@ export default function BrandMark({
     return (
       <Link
         href={href}
+        aria-label={SITE_NAME}
         className="inline-flex items-center gap-3 text-[#ffe08a]"
       >
         {content}

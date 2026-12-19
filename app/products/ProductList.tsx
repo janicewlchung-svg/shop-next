@@ -85,7 +85,7 @@ export default function ProductList() {
             placeholder="48"
           />
         </label>
-        <button type="submit" className="btn" disabled={pending}>
+        <button type="submit" className="btn w-full sm:w-auto" disabled={pending}>
           新增
         </button>
       </form>

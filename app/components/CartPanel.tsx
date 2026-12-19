@@ -29,11 +29,13 @@ export default function CartPanel() {
       aria-label="購物車"
       aria-hidden={!isOpen}
       inert={!isOpen}
-      className={`night-sky sticky top-0 h-screen shrink-0 overflow-hidden border-[#f6d36a] transition-[width,border-width] duration-300 ${
-        isOpen ? "w-80 border-l-[3px]" : "w-0 border-l-0"
+      className={`night-sky z-50 h-screen shrink-0 overflow-hidden border-[#f6d36a] transition-[width,border-width] duration-300 ${
+        isOpen
+          ? "fixed inset-0 w-full border-l-0 sm:sticky sm:top-0 sm:w-80 sm:border-l-[3px]"
+          : "sticky top-0 w-0 border-l-0"
       }`}
     >
-      <div className="flex h-full w-80 flex-col">
+      <div className="flex h-full w-full flex-col sm:w-80">
         <div className="flex h-[4.5rem] items-center justify-between gap-3 border-b-[3px] border-[#f6d36a] px-5">
           <p className="text-sm font-semibold text-[#ffe08a]">購物車</p>
           <button type="button" className="btn-ghost" onClick={closeCart}>

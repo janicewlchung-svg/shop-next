@@ -14,6 +14,12 @@
   --font-heading: var(--font-cafe-heading);
 }
 
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
@@ -62,7 +68,7 @@ body {
 }
 
 .page-shell {
-  @apply mx-auto flex w-full max-w-4xl flex-1 flex-col px-6 py-10 sm:px-10;
+  @apply mx-auto flex w-full max-w-4xl flex-1 flex-col px-4 py-8 sm:px-10 sm:py-10;
 }
 
 .page-title {
@@ -82,7 +88,7 @@ body {
 }
 
 .body-copy {
-  @apply text-sm leading-6 text-[#d9d0f0];
+  @apply text-base leading-7 text-[#d9d0f0] sm:text-sm sm:leading-6;
 }
 
 .field {
@@ -90,19 +96,19 @@ body {
 }
 
 .btn-ghost {
-  @apply inline-flex h-8 items-center justify-center rounded-full border-[2px] border-[#f6d36a] px-3 text-xs font-bold text-[#ffe08a];
+  @apply inline-flex h-10 min-w-10 items-center justify-center rounded-full border-[2px] border-[#f6d36a] px-3 text-xs font-bold text-[#ffe08a] sm:h-8;
 }
 
 .qty-stepper {
-  @apply inline-flex h-8 w-[9.5rem] items-center justify-center overflow-hidden rounded-full border-[2px] border-[#f6d36a];
+  @apply inline-flex h-10 w-[10.5rem] items-center justify-center overflow-hidden rounded-full border-[2px] border-[#f6d36a] sm:h-8 sm:w-[9.5rem];
 }
 
 .qty-btn {
-  @apply inline-flex h-8 w-8 shrink-0 items-center justify-center text-sm font-bold leading-none text-[#ffe08a];
+  @apply inline-flex h-10 w-10 shrink-0 items-center justify-center text-base font-bold leading-none text-[#ffe08a] sm:h-8 sm:w-8 sm:text-sm;
 }
 
 .qty-field {
-  @apply h-8 w-10 shrink-0 border-0 bg-transparent p-0 text-center text-sm leading-8 text-[#f6f1e4] outline-none;
+  @apply h-10 w-10 shrink-0 border-0 bg-transparent p-0 text-center text-base leading-10 text-[#f6f1e4] outline-none sm:h-8 sm:leading-8 sm:text-sm;
   appearance: textfield;
   -moz-appearance: textfield;
 }

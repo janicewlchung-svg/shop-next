@@ -24,7 +24,7 @@ export default function Home() {
       <p className="font-heading mt-8 max-w-xl text-center text-2xl tracking-wide text-[#ffe08a] sm:text-3xl">
         {SITE_TAGLINE}
       </p>
-      <p className="body-copy mt-5 max-w-xl text-center text-base leading-7">
+      <p className="body-copy mt-5 max-w-xl px-1 text-center text-base leading-7">
         {SITE_STORY}
       </p>
     </main>

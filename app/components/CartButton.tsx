@@ -8,9 +8,10 @@ export default function CartButton() {
   return (
     <button
       type="button"
-      className="relative inline-flex h-10 items-center gap-2 rounded-full border-[2px] border-[#f6d36a] px-3 text-xs font-semibold text-[#ffe08a] transition-colors hover:text-white sm:text-sm"
+      className="relative inline-flex h-10 min-w-10 items-center justify-center gap-2 rounded-full border-[2px] border-[#f6d36a] px-2.5 text-xs font-semibold text-[#ffe08a] transition-colors hover:text-white sm:px-3 sm:text-sm"
       aria-expanded={isOpen}
       aria-controls="cart-panel"
+      aria-label={cups > 0 ? `購物車 ${cups}` : "購物車"}
       onClick={toggleCart}
     >
       <svg
@@ -22,7 +23,7 @@ export default function CartButton() {
         <circle cx="9" cy="20" r="1.3" fill="currentColor" stroke="none" />
         <circle cx="18" cy="20" r="1.3" fill="currentColor" stroke="none" />
       </svg>
-      <span>購物車</span>
+      <span className="hidden min-[420px]:inline">購物車</span>
       {cups > 0 ? (
         <span className="inline-flex min-w-5 items-center justify-center rounded-full bg-[#ffe08a] px-1.5 text-[11px] font-bold text-[#0d1224]">
           {cups}
