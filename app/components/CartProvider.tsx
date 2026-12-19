@@ -30,6 +30,7 @@ type CartContextValue = {
   add: (product: Product) => void;
   setCups: (id: string, cups: number) => void;
   remove: (id: string) => void;
+  clear: () => void;
 };
 
 const STORAGE_KEY = "moon-cafe-cart";
@@ -113,6 +114,9 @@ export function CartProvider({ children }: { children: ReactNode }) {
       },
       remove(id: string) {
         setItems((current) => current.filter((item) => item.id !== id));
+      },
+      clear() {
+        setItems([]);
       },
     };
   }, [items, isOpen]);

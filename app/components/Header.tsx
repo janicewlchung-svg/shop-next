@@ -1,4 +1,5 @@
 import Link from "next/link";
+import AuthMenu from "./AuthMenu";
 import BrandMark from "./BrandMark";
 import CartButton from "./CartButton";
 import { navLinks } from "./nav-links";
@@ -10,10 +11,10 @@ export default function Header() {
         <div className="shrink-0">
           <BrandMark compact />
         </div>
-        <div className="flex min-w-0 items-center gap-3 sm:gap-6">
+        <div className="flex min-w-0 items-center gap-2 sm:gap-4">
           <nav
             aria-label="Main"
-            className="flex items-center gap-3 whitespace-nowrap text-[11px] font-medium text-[#d8d3c8] min-[420px]:text-sm sm:gap-6"
+            className="flex items-center gap-2 whitespace-nowrap text-[11px] font-medium text-[#d8d3c8] min-[420px]:text-sm sm:gap-5"
           >
             {navLinks.map((link) => (
               <Link
@@ -25,6 +26,7 @@ export default function Header() {
               </Link>
             ))}
           </nav>
+          <AuthMenu />
           <CartButton />
         </div>
       </div>
