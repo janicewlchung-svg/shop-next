@@ -30,6 +30,9 @@ type CartContextValue = {
   add: (product: Product) => void;
   setCups: (id: string, cups: number) => void;
   remove: (id: string) => void;
+  removePurchased: (
+    purchased: { id?: string; product: string; quantity: number }[],
+  ) => void;
   clear: () => void;
 };
 
@@ -114,6 +117,28 @@ export function CartProvider({ children }: { children: ReactNode }) {
       },
       remove(id: string) {
         setItems((current) => current.filter((item) => item.id !== id));
+      },
+      removePurchased(
+        purchased: { id?: string; product: string; quantity: number }[],
+      ) {
+        setItems((current) => {
+          let next = current;
+
+          for (const item of purchased) {
+            next = next.flatMap((cartItem) => {
+              const matchesId = Boolean(item.id) && cartItem.id === item.id;
+              const matchesName = cartItem.name === item.product;
+              if (!matchesId && !matchesName) {
+                return [cartItem];
+              }
+
+              const remaining = cartItem.cups - item.quantity;
+              return remaining > 0 ? [{ ...cartItem, cups: remaining }] : [];
+            });
+          }
+
+          return next;
+        });
       },
       clear() {
         setItems([]);

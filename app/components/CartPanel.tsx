@@ -29,6 +29,11 @@ export default function CartPanel() {
       });
       const payload = (await response.json()) as { url?: string; error?: string };
 
+      if (response.status === 401) {
+        setCheckoutError("Please log in before checkout.");
+        return;
+      }
+
       if (!response.ok || !payload.url) {
         setCheckoutError(payload.error ?? "Could not start Stripe Checkout");
         return;
