@@ -63,7 +63,7 @@ export default function CartPanel() {
       aria-label="購物車"
       aria-hidden={!isOpen}
       inert={!isOpen}
-      className={`z-50 h-screen shrink-0 overflow-hidden bg-[#0c0f18] transition-[width,border-width] duration-300 ${
+      className={`z-50 h-screen shrink-0 overflow-hidden bg-[#2f3950] transition-[width,border-width] duration-300 ${
         isOpen
           ? "fixed inset-0 w-full border-l-0 sm:sticky sm:top-0 sm:w-80 sm:border-l sm:border-white/8"
           : "sticky top-0 w-0 border-l-0"

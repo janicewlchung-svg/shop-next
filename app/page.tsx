@@ -12,7 +12,7 @@ export default function Home() {
           priority
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#090b12] via-[#090b12]/25 to-black/10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#2a3348] via-[#2a3348]/20 to-black/5" />
         <div className="relative mx-auto flex min-h-[72vh] w-full max-w-6xl flex-col justify-end px-4 pb-12 pt-24 sm:px-8 sm:pb-16">
           <p className="text-xs font-medium tracking-[0.28em] text-[var(--moon)]">
             NIGHT CAFE

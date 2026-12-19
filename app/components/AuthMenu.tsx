@@ -109,7 +109,7 @@ export default function AuthMenu() {
       {open ? (
         <div
           id="auth-panel"
-          className="absolute right-0 z-40 mt-2 w-max min-w-[12rem] max-w-[min(22rem,calc(100vw-2rem))] rounded-2xl border border-white/10 bg-[#12151f] p-4 shadow-[0_24px_60px_rgba(0,0,0,0.35)]"
+          className="absolute right-0 z-40 mt-2 w-max min-w-[12rem] max-w-[min(22rem,calc(100vw-2rem))] rounded-2xl border border-white/12 bg-[#343e56] p-4 shadow-[0_18px_40px_rgba(16,22,36,0.28)]"
         >
           {userEmail ? (
             <div className="flex flex-col gap-3">

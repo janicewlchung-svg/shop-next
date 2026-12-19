@@ -6,7 +6,7 @@ import { navLinks } from "./nav-links";
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-30 flex min-h-16 items-center border-b border-white/8 bg-[#090b12]/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-30 flex min-h-16 items-center border-b border-white/10 bg-[#2a3348]/78 backdrop-blur-xl">
       <div className="mx-auto flex min-h-16 w-full max-w-6xl flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2 sm:flex-nowrap sm:gap-4 sm:px-8">
         <div className="shrink-0">
           <BrandMark compact />
