@@ -97,9 +97,10 @@ export default function AuthMenu() {
     <div className="relative shrink-0">
       <button
         type="button"
-        className="inline-flex h-10 max-w-[9.5rem] items-center justify-center truncate rounded-full border border-white/12 bg-white/5 px-3 text-xs font-semibold text-white transition-colors hover:bg-white/10 sm:text-sm"
+        className="inline-flex h-10 w-auto items-center justify-center whitespace-nowrap rounded-full border border-white/12 bg-white/5 px-3 text-xs font-semibold text-white transition-colors hover:bg-white/10 sm:text-sm"
         aria-expanded={open}
         aria-controls="auth-panel"
+        title={userEmail ?? "Login"}
         onClick={() => setOpen((current) => !current)}
       >
         {userEmail ? userEmail : "Login"}
@@ -108,11 +109,11 @@ export default function AuthMenu() {
       {open ? (
         <div
           id="auth-panel"
-          className="absolute right-0 z-40 mt-2 w-[min(18rem,calc(100vw-2rem))] rounded-2xl border border-white/10 bg-[#12151f] p-4 shadow-[0_24px_60px_rgba(0,0,0,0.35)]"
+          className="absolute right-0 z-40 mt-2 w-max min-w-[12rem] max-w-[min(22rem,calc(100vw-2rem))] rounded-2xl border border-white/10 bg-[#12151f] p-4 shadow-[0_24px_60px_rgba(0,0,0,0.35)]"
         >
           {userEmail ? (
             <div className="flex flex-col gap-3">
-              <p className="truncate text-sm text-[#f4f1ea]">{userEmail}</p>
+              <p className="break-all text-sm text-[#f4f1ea]">{userEmail}</p>
               <button
                 type="button"
                 className="btn-secondary w-full"
