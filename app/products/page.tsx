@@ -7,8 +7,11 @@ export const metadata: Metadata = {
 
 export default function ProductsPage() {
   return (
-    <main className="page-shell items-center">
-      <h1 className="page-title">Products</h1>
+    <main className="page-shell">
+      <p className="text-xs font-medium tracking-[0.28em] text-[var(--moon)]">
+        MENU
+      </p>
+      <h1 className="page-title mt-3">Products</h1>
       <ProductList />
     </main>
   );

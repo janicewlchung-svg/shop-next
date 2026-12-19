@@ -5,13 +5,15 @@ import { navLinks } from "./nav-links";
 
 export default function Header() {
   return (
-    <header className="night-sky flex min-h-[4.5rem] items-center border-b-[3px] border-[#f6d36a]">
-      <div className="mx-auto flex h-full w-full max-w-4xl items-center justify-between gap-2 px-3 sm:gap-6 sm:px-10">
-        <BrandMark compact />
-        <div className="flex min-w-0 items-center gap-2 sm:gap-5">
+    <header className="sticky top-0 z-30 flex h-16 items-center border-b border-white/8 bg-[#090b12]/80 backdrop-blur-xl">
+      <div className="mx-auto flex h-full w-full max-w-6xl items-center justify-between gap-3 px-4 sm:px-8">
+        <div className="shrink-0">
+          <BrandMark compact />
+        </div>
+        <div className="flex min-w-0 items-center gap-3 sm:gap-6">
           <nav
             aria-label="Main"
-            className="flex items-center gap-2 text-[11px] font-semibold text-[#ffe08a] min-[420px]:gap-3 min-[420px]:text-xs sm:gap-5 sm:text-sm"
+            className="flex items-center gap-3 whitespace-nowrap text-[11px] font-medium text-[#d8d3c8] min-[420px]:text-sm sm:gap-6"
           >
             {navLinks.map((link) => (
               <Link

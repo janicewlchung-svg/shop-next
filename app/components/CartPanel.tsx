@@ -29,15 +29,15 @@ export default function CartPanel() {
       aria-label="購物車"
       aria-hidden={!isOpen}
       inert={!isOpen}
-      className={`night-sky z-50 h-screen shrink-0 overflow-hidden border-[#f6d36a] transition-[width,border-width] duration-300 ${
+      className={`z-50 h-screen shrink-0 overflow-hidden bg-[#0c0f18] transition-[width,border-width] duration-300 ${
         isOpen
-          ? "fixed inset-0 w-full border-l-0 sm:sticky sm:top-0 sm:w-80 sm:border-l-[3px]"
+          ? "fixed inset-0 w-full border-l-0 sm:sticky sm:top-0 sm:w-80 sm:border-l sm:border-white/8"
           : "sticky top-0 w-0 border-l-0"
       }`}
     >
       <div className="flex h-full w-full flex-col sm:w-80">
-        <div className="flex h-[4.5rem] items-center justify-between gap-3 border-b-[3px] border-[#f6d36a] px-5">
-          <p className="text-sm font-semibold text-[#ffe08a]">購物車</p>
+        <div className="flex h-16 items-center justify-between gap-3 border-b border-white/8 px-5">
+          <p className="text-sm font-semibold text-white">購物車</p>
           <button type="button" className="btn-ghost" onClick={closeCart}>
             關閉
           </button>
@@ -50,11 +50,11 @@ export default function CartPanel() {
               {items.map((item) => (
                 <li
                   key={item.id}
-                  className="flex flex-col gap-2 border-b border-[#f6d36a]/40 pb-4 last:border-b-0 last:pb-0"
+                  className="flex flex-col gap-2 border-b border-white/8 pb-4 last:border-b-0 last:pb-0"
                 >
                   <div className="flex items-start justify-between gap-3">
                     <p className="truncate text-sm">{item.name}</p>
-                    <p className="shrink-0 text-sm tabular-nums text-[#ffe08a]">
+                    <p className="shrink-0 text-sm tabular-nums text-[var(--moon)]">
                       {formatPrice(item.unitPrice * item.cups)}
                     </p>
                   </div>
@@ -102,7 +102,7 @@ export default function CartPanel() {
           )}
         </div>
         {items.length > 0 ? (
-          <p className="border-t-[3px] border-[#f6d36a] px-5 py-4 text-right text-sm font-semibold text-[#ffe08a]">
+          <p className="border-t border-white/8 px-5 py-4 text-right text-sm font-semibold text-white">
             {cups} 杯 · 總額 {totalLabel}
           </p>
         ) : null}

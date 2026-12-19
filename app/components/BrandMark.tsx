@@ -15,19 +15,21 @@ export default function BrandMark({
   const content = (
     <>
       <span
-        className={`flex items-center justify-center rounded-full border-[3px] border-[#f6d36a] bg-[#2a2450] text-[#ffe08a] shadow-[3px_3px_0_#f6d36a] ${
-          isLarge ? "h-16 w-16" : "h-10 w-10"
+        className={`flex items-center justify-center rounded-full bg-white/5 text-[var(--moon)] ring-1 ring-white/10 ${
+          isLarge ? "h-14 w-14" : "h-9 w-9"
         }`}
       >
-        <MoonIcon className={isLarge ? "h-9 w-9" : "h-6 w-6"} />
+        <MoonIcon className={isLarge ? "h-7 w-7" : "h-5 w-5"} />
       </span>
       <span
-        className={`font-heading tracking-wide ${
+        className={`font-heading whitespace-nowrap tracking-tight ${
+          compact ? "brand-wordmark " : ""
+        }${
           isLarge
-            ? "text-3xl sm:text-6xl"
+            ? "text-4xl font-semibold sm:text-6xl"
             : compact
-              ? "hidden text-base min-[420px]:inline sm:text-lg"
-              : "text-base sm:text-lg"
+              ? "hidden text-base font-semibold min-[420px]:inline sm:text-lg"
+              : "text-base font-semibold sm:text-lg"
         }`}
       >
         {SITE_NAME}
@@ -40,7 +42,7 @@ export default function BrandMark({
       <Link
         href={href}
         aria-label={SITE_NAME}
-        className="inline-flex items-center gap-3 text-[#ffe08a]"
+        className="inline-flex items-center gap-3 text-white"
       >
         {content}
       </Link>
@@ -48,6 +50,6 @@ export default function BrandMark({
   }
 
   return (
-    <div className="inline-flex items-center gap-3 text-[#ffe08a]">{content}</div>
+    <div className="inline-flex items-center gap-3 text-white">{content}</div>
   );
 }

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Fredoka, Nunito } from "next/font/google";
+import { DM_Sans, Outfit } from "next/font/google";
 import { CartProvider } from "./components/CartProvider";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
@@ -7,13 +7,13 @@ import ShopShell from "./components/ShopShell";
 import { SITE_NAME, SITE_TAGLINE } from "./lib/site";
 import "./globals.css";
 
-const cafeSans = Nunito({
+const cafeSans = DM_Sans({
   variable: "--font-cafe-sans",
   subsets: ["latin"],
-  weight: ["400", "600", "700"],
+  weight: ["400", "500", "600", "700"],
 });
 
-const cafeHeading = Fredoka({
+const cafeHeading = Outfit({
   variable: "--font-cafe-heading",
   subsets: ["latin"],
   weight: ["500", "600", "700"],

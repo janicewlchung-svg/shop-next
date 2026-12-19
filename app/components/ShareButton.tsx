@@ -57,7 +57,7 @@ export default function ShareButton({
   }
 
   return (
-    <button type="button" className="btn" onClick={onShare}>
+    <button type="button" className="btn-secondary" onClick={onShare}>
       {copied ? "Link copied" : "Share"}
     </button>
   );

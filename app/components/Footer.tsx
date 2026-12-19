@@ -4,12 +4,12 @@ import { navLinks } from "./nav-links";
 
 export default function Footer() {
   return (
-    <footer className="night-sky mt-auto border-t-[3px] border-[#f6d36a]">
-      <div className="mx-auto flex w-full max-w-4xl flex-col items-center gap-4 px-4 py-8 sm:px-10">
+    <footer className="mt-auto border-t border-white/8 bg-[#090b12]">
+      <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-8">
         <BrandMark href="/" />
         <nav
           aria-label="Footer"
-          className="flex items-center gap-5 text-sm font-semibold text-[#ffe08a]"
+          className="flex items-center gap-5 text-sm font-medium text-[#d8d3c8]"
         >
           {navLinks.map((link) => (
             <Link
@@ -21,7 +21,6 @@ export default function Footer() {
             </Link>
           ))}
         </nav>
-        <p className="text-xs text-[#c9bddf]">Daily 08:00 – 18:00</p>
       </div>
     </footer>
   );

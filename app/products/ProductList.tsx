@@ -58,12 +58,12 @@ export default function ProductList() {
   }
 
   return (
-    <div className="flex w-full flex-col items-center">
+    <div className="flex w-full flex-col">
       <form
         onSubmit={onAdd}
-        className="mt-8 flex w-full max-w-xl flex-col gap-3 sm:flex-row sm:items-end"
+        className="surface-card mt-8 flex w-full flex-col gap-3 rounded-2xl p-4 sm:flex-row sm:items-end sm:p-5"
       >
-        <label className="flex flex-1 flex-col gap-1 text-sm text-[#c9bddf]">
+        <label className="flex flex-1 flex-col gap-1 text-sm text-[#c5c0b6]">
           Name
           <input
             name="name"
@@ -73,7 +73,7 @@ export default function ProductList() {
             placeholder="Drink name"
           />
         </label>
-        <label className="flex w-full flex-col gap-1 text-sm text-[#c9bddf] sm:w-32">
+        <label className="flex w-full flex-col gap-1 text-sm text-[#c5c0b6] sm:w-32">
           Price
           <input
             name="price"

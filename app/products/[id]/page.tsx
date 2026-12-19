@@ -54,7 +54,7 @@ export default function ProductDetailPage({
   params: Promise<{ id: string }>;
 }) {
   return (
-    <main className="page-shell items-center justify-center">
+    <main className="page-shell">
       <Suspense fallback={<p className="body-copy">Loading…</p>}>
         <ProductDetail params={params} />
       </Suspense>
@@ -75,14 +75,21 @@ async function ProductDetail({
   }
 
   return (
-    <article className="cartoon-card w-full max-w-xl rounded-[28px] p-5 sm:p-6">
-      <ProductImage product={product} priority />
-      <h1 className="font-heading mt-5 text-3xl tracking-wide text-[#ffe08a] sm:text-4xl">
-        {product.name}
-      </h1>
-      <p className="body-copy mt-3">{product.description}</p>
-      <p className="body-copy mt-3">{product.introduction}</p>
-      <ProductDetailActions product={product} />
+    <article className="grid w-full gap-8 md:grid-cols-2 md:items-start">
+      <div className="surface-card overflow-hidden rounded-3xl p-3">
+        <ProductImage product={product} priority />
+      </div>
+      <div>
+        <p className="text-xs font-medium tracking-[0.28em] text-[var(--moon)]">
+          DRINK
+        </p>
+        <h1 className="font-heading mt-3 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
+          {product.name}
+        </h1>
+        <p className="body-copy mt-5">{product.description}</p>
+        <p className="body-copy mt-3">{product.introduction}</p>
+        <ProductDetailActions product={product} />
+      </div>
     </article>
   );
 }

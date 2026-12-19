@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <main className="page-shell items-center justify-center">
+    <main className="page-shell">
       <h1 className="page-title">About Us</h1>
     </main>
   );
